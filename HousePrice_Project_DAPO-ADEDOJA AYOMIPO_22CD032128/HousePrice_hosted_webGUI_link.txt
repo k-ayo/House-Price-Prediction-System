@@ -1,0 +1,7 @@
+Name: DAPO-ADEDOJA AYOMIPO
+Matric Number: 22CD032128
+Machine Learning Algorithm Used: Linear Regression
+Model Persistence Method: Pickle
+Live URL: https://house-price-prediction-system-euxd.onrender.com
+
+GitHub Repository: https://github.com/k-ayo/House-Price-Prediction-System
